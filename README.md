@@ -28,6 +28,21 @@ $$
 (\epsilon)_{g}\frac{\partial C}{\partial t}=D_{ef}\frac{\partial^2 C}{\partial y^2}-r_{O2}
 $$
 
+Las dos ecuaciones se encuentran acopladas debido justamente a los aportes de las reacciones en cada uno, donde la temperatura afecta al consumo de oxígeno y el oxígeno afecta la generación de Temperatura. Como cada una depende de la otra se tendrá que actualizar ambas variables de forma consistente.
+
+Las condiciones de borde e iniciales son:
+
+
+$$\begin{aligned}
+\text{1. Base adiabática:} & \quad \left.\frac{\partial T}{\partial y}\right|_{y=0} = 0 
+\text{2. Convección en superficie superior:} & \quad -k\left.\frac{\partial T}{\partial y}\right|_{y=H} = h\left[T(H,t) - T_\infty\right] 
+\text{3. base impermeable:} & \quad \left.\frac{\partial C}{\partial y}\right|_{y=0} = 0 
+\text{4. Concentración ambiental:} & \quad C_\infty = C(H,t)
+\text{5. Temperatura inicial:} & \quad T(y,0) = T_0 
+\text{6. Concentración inicial:} & \quad C(y,0) = C_0
+\end{aligned}$$
+
+
 
 
 
