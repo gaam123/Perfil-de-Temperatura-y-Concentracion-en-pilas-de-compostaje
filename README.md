@@ -34,11 +34,11 @@ Las condiciones de borde e iniciales son:
 
 $$
 \begin{aligned}
-\text{1. Base adiabática:} & \quad \left.\frac{\partial T}{\partial y}\right|_{y=0} = 0 \\[6pt]
-\text{2. Convección en superficie superior:} & \quad -k_{\text{ef}}\left.\frac{\partial T}{\partial y}\right|_{y=H} = h\left[T(H,t) - T_\infty\right] \\[6pt]
-\text{3. Base impermeable:} & \quad \left.\frac{\partial C}{\partial y}\right|_{y=0} = 0 \\[6pt]
-\text{4. Concentración ambiental:} & \quad C(H,t) = C_\infty \\[6pt]
-\text{5. Temperatura inicial:} & \quad T(y,0) = T_0 \\[6pt]
+\text{1. Base adiabática:} & \left.\frac{\partial T}{\partial y}\right|_{y=0} = 0 \\
+\text{2. Convección en superficie superior:} & \quad -k_{\text{ef}}\left.\frac{\partial T}{\partial y}\right|_{y=H} = h\left[T(H,t) - T_\infty\right] \\
+\text{3. Base impermeable:} & \quad \left.\frac{\partial C}{\partial y}\right|_{y=0} = 0 \\
+\text{4. Concentración ambiental:} & \quad C(H,t) = C_\infty \\
+\text{5. Temperatura inicial:} & \quad T(y,0) = T_0 \\
 \text{6. Concentración inicial:} & \quad C(y,0) = C_0
 \end{aligned}
 $$
