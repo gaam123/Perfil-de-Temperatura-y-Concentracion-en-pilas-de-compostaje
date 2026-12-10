@@ -12,7 +12,15 @@ Se hizo uso de Inteligencia artificial (Gemini, ChatGPT) para
 
 Para la modelación del problema se optará por el caso 1-D transiente, en el cual el perfil de temperatura y de masa están acoplados. Se tomará una pila de compostaje de altura H = 2.5 [m], en contacto con el suelo y con la atmósfera en la superficie superior. Se asumirá que el perfil de humedad es constante en toda la pila, por lo que la transferencia de masa se hará en cuanto al oxígeno. El modelo será unidimensional, por lo que el transporte de calor y el consumo de oxígeno se verá en el eje y, despreciando los componentes horizontales. Al ser un sistema transiente las variables dependen tanto como del tiempo como la posición vertical:T=T(y,t),  C=CO2(y,t). Se tomará la pila como un sólido estático, por lo que el principal mecanismo de calor dentro de la pila será por conducción, en el cual habrá generación volumétrica debido a las reacciones exotérmicas de los microorganismos y la oxidación de la materia orgánica, las dos fuentes usan el oxígeno en sus reacciones.
 En la superficie superior habrá intercambio por convección, y se asumirá el suelo como una superficie adiabática que no influye en el balance.
-En cuanto a la transferencia del oxígeno se modelará mediante difusión que sigue la Ley de Fick, con flujo convectivo despreciable y se asume que la superficie en contacto con la atmósfera mantiene la concentración de oxígeno constante en esa región
+En cuanto a la transferencia del oxígeno se modelará mediante difusión que sigue la Ley de Fick, con flujo convectivo despreciable y se asume que la superficie en contacto con la atmósfera mantiene la concentración de oxígeno constante en esa región.
+
+Las ecuaciones gobernantes de los perfiles del sistema son:
+
+Energía: 
+
+$$
+(\rho c_p)\frac{\partial T}{\partial t}=k_{ef}\frac{\partial^2 T}{\partial y^2}+q_{gen}
+$$
 
 
 
