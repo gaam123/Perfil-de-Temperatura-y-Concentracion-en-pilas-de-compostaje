@@ -24,7 +24,7 @@ $$
 
 Masa:
 $$
-(\epsilon)_{\mathrm{g}}\frac{\partial C}{\partial t}=D_{ef}\frac{\partial^2 C}{\partial y^2}-r_{O2}
+(\epsilon)_{g}\frac{\partial C}{\partial t}=D_{ef}\frac{\partial^2 C}{\partial y^2}-r_{O2}
 $$
 
 
