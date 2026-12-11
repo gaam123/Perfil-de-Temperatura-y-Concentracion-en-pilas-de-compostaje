@@ -53,7 +53,8 @@ Representación de propuesta con sopladores y termostáto.
 
 <img width="937" height="501" alt="image" src="https://github.com/user-attachments/assets/55cb6ef9-e1f6-4a4e-abc8-59350349d7db" />
 
-5. Descripción del método númerico
+
+5. **Descripción del método númerico**
 
 Se implementó un modelo transiente unidimensional, debido a la naturaleza de la fuente de calor volumétrica y consumo de $O_2$ estas están acopladas de forma no lineal. 
 En los pasos de discretización, primero se divide el dominio vertical de altura $H = 2{,}5\ \text{m}$ en $N = 101$ nodos iguales, mientras el tiempo avanza con paso uniforme $\Delta t$ hasta $t_{\text{max}}$. Luego, las derivadas temporales se aproximan con diferencias hacia adelante y las derivadas espaciales de segundo orden con diferencias centrales.
