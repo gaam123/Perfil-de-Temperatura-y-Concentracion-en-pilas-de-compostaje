@@ -77,8 +77,20 @@ En cada iteración $k$, primero se actualiza el perfil de concentración de oxí
 Este método es adecuado para estudiar la pila de compostaje porque la cinética con inhibición térmica y el acoplamiento con el oxígeno son no lineales, y la iteración de punto fijo dentro de cada paso resuelve esa problemática sin necesidad de linealizaciones complejas ni sistemas implícitos acoplados de gran tamaño. Al mismo tiempo, frente a los gradientes térmicos y de oxígeno que se desarrollan e de baja conductividad efectiva a lo largo de 7 a 14 días, la forma explícita en el tiempo resulta fácil de implementar, y estable para $\Delta t$ suficientemente pequeños.
 
 6. **Análisis de independencia de grilla**
-7. **Instrucciones para ejecutar el código**
-8. **Gráficos generados**
+
+Para evaluar la independencia respecto de la discretización espacial, se realizaron simulaciones utilizando tres resoluciones: 51, 101 y 201 nodos, manteniendo constantes los parámetros físicos, las condiciones iniciales, las condiciones de borde y el paso temporal de 2 s. El tiempo total de simulación fue de 14 días.
+Las variables que se seleccionaron para medir la independencia fueron: Temperatura máxima alcanzada en la pila y la concentración mínima alcanzada en la pila. Y se realizó sobre el sistema sin aireación. Los resultados obtenidos fueron:
+
+| Nodos $N$ | $\Delta y\ [\text{m}]$ | $T_{\max}\ [^\circ\text{C}]$ | $C_{\text{base},\min}\ [\text{mol/m}^3]$ |
+| :---: | :---: | :---: | :---: |
+| 51 | $0{,}0500$ | $88{,}4104$ | $0{,}124211$ |
+| 101 | $0{,}0250$ | $88{,}4246$ | $0{,}124053$ |
+| 201 | $0{,}0125$ | $88{,}4315$ | $0{,}124013$ |
+
+Con esto se decidió elegir el sistema con 101 nodos ya que aumentarlo a 201 solo propone una diferencia 0.00192 % y 0.03203 % en temperatura y concentración respectivamente. Por lo que se elige el modelo intermedio entre trabajo computacional y simpleza.
+
+8. **Instrucciones para ejecutar el código**
+9. **Gráficos generados**
 
 
 
