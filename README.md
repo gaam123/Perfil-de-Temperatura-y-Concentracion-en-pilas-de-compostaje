@@ -92,7 +92,8 @@ Con esto se decidió elegir el sistema con 101 nodos ya que aumentarlo a 201 sol
 8. **Instrucciones para ejecutar el código**
 
 El código se realizó en python 3.13.18 y se usaron las librerías "NumPy" versión 2.4.6 y "MatPlotLib" versión 3.10.0. Pero el mínimo para poder correr los códigos es Python 3.10+, NumPy 1.25+ y MatPlotLib 3.7+.
-Para utilizar el d
+Para utilizar el código descarge el documento "notebook_codigo_compostaje.ipynb" desde el repositorio y ábralo en Google Colab o Jupyter Notebook. Para obtener los resultados y los gráficos corra las celdas en orden. La primera celda pide importar NumPy y MatplotLib, los cuales son necesarios para el funcionamiento del resto del código. Si no están descargadas con la celda se puede usar "pip install numpy matplotlib" para hacerlo.
+
 10. **Gráficos generados**
 
 
