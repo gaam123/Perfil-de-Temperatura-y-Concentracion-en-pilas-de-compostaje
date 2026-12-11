@@ -1,4 +1,4 @@
-# Perfil-de-Temperatura-y-Concentracion-el-pilas-de-compostaje
+# Perfil-de-Temperatura-y-Concentracion-en-pilas-de-compostaje
 
 1. **Descripción general del proyecto:**
 
