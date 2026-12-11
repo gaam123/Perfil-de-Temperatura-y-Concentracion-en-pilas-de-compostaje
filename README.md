@@ -59,7 +59,7 @@ Representación de propuesta con sopladores y termostáto.
 Se implementó un modelo transiente unidimensional, debido a la naturaleza de la fuente de calor volumétrica y consumo de $O_2$ estas están acopladas de forma no lineal. 
 En los pasos de discretización, primero se divide el dominio vertical de altura $H = 2{,}5\ \text{m}$ en $N = 101$ nodos iguales, mientras el tiempo avanza con paso uniforme $\Delta t$ hasta $t_{\text{max}}$. Luego, las derivadas temporales se aproximan con diferencias hacia adelante y las derivadas espaciales de segundo orden con diferencias centrales.
 
-Quedando como: 
+Quedando de la forma: 
 
 $$
 C_i^{(k+1)} = C_i^n + D_{ef} \Delta t \frac{C_{i-1}^{(k)} - 2C_i^{(k)} + C_{i+1}^{(k)}}{\epsilon \Delta y^2} - \frac{\Delta t}{\epsilon} r_{O_2}(T_i^{(k)}, C_i^{(k)})
