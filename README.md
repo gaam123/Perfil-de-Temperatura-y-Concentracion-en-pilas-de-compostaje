@@ -76,7 +76,9 @@ En cada iteración $k$, primero se actualiza el perfil de concentración de oxí
 
 Este método es adecuado para estudiar la pila de compostaje porque la cinética con inhibición térmica y el acoplamiento con el oxígeno son no lineales, y la iteración de punto fijo dentro de cada paso resuelve esa problemática sin necesidad de linealizaciones complejas ni sistemas implícitos acoplados de gran tamaño. Al mismo tiempo, frente a los gradientes térmicos y de oxígeno que se desarrollan e de baja conductividad efectiva a lo largo de 7 a 14 días, la forma explícita en el tiempo resulta fácil de implementar, y estable para $\Delta t$ suficientemente pequeños.
 
-
+6. **Análisis de independencia de grilla**
+7. **Instrucciones para ejecutar el código**
+8. **Gráficos generados**
 
 
 
