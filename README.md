@@ -45,8 +45,13 @@ $$
 
 **Esquema gráfico**
 
+Sistema original, unidimensional, con difusión y conducción en sentidos opuestos y con base impermeable.
+
 <img width="622" height="487" alt="image" src="https://github.com/user-attachments/assets/b51137d5-deda-49f8-aff7-6c09bc963ac1" />
 
+Representación de propuesta con sopladores y termostáto.
+
+<img width="937" height="501" alt="image" src="https://github.com/user-attachments/assets/55cb6ef9-e1f6-4a4e-abc8-59350349d7db" />
 
 
 
