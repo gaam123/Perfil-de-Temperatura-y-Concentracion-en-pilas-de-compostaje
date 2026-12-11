@@ -45,7 +45,8 @@ $$
 
 **Esquema gráfico**
 
-<img width="653" height="487" alt="image" src="https://github.com/user-attachments/assets/8c0dbf89-a2b4-41af-bcce-b81015573280" />
+<img width="653" height="487" alt="image" src="https://github.com/user-attachments/assets/1e495984-52e9-458b-93ad-daeb8a88f0ac" />
+
 
 
 
