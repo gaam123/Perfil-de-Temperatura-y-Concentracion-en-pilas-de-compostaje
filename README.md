@@ -1,14 +1,14 @@
 # Perfil-de-Temperatura-y-Concentracion-el-pilas-de-compostaje
 
-**Descripción general del proyecto:**
+1. **Descripción general del proyecto:**
 
 Las pilas de compostaje son un método utilizado a escala semi-industrial para transformar residuos orgánicos en compost maduro mediante la descomposición aeróbica. En Chile, esta práctica representa una alternativa relevante frente al manejo tradicional de residuos, considerando que aproximadamente el 58 % de los residuos sólidos municipales corresponde a materia orgánica [1]. En este contexto,  las plantas de pilas de compostaje se enfrentan a desafíos como el control de externalidades (olores y humedad), restricciones climáticas (manejo de la humedad frente a precipitaciones o climas secos), contaminación de residuos orgánicos, falta de presupuesto y como último, la acumulación extrema de calor provocando que las pilas lleguen a temperaturas de inhibición de la actividad biológica. La acumulación de calor en las pilas de compostaje, la actividad de microorganismos aeróbicos y la oxidación de la materia orgánica generan calor, provocando un aumento de temperatura en su interior. Una acumulación excesiva puede generar condiciones desfavorables para el proceso e incluso favorecer fenómenos de auto calentamiento y combustión [2].
 
-**Declaración uso de IA:**
+2. **Declaración uso de IA:**
 
 Se hizo uso de Inteligencia artificial (Gemini, ChatGPT) para 
 
-**Descripción del problema y modelo:**
+3. **Descripción del problema y modelo:**
 
 Para la modelación del problema se optará por el caso 1-D transiente, en el cual el perfil de temperatura y de masa están acoplados. Se tomará una pila de compostaje de altura H = 2.5 [m], en contacto con el suelo y con la atmósfera en la superficie superior. Se asumirá que el perfil de humedad es constante en toda la pila, por lo que la transferencia de masa se hará en cuanto al oxígeno. El modelo será unidimensional, por lo que el transporte de calor y el consumo de oxígeno se verá en el eje y, despreciando los componentes horizontales. Al ser un sistema transiente las variables dependen tanto como del tiempo como la posición vertical:T=T(y,t),  C=CO2(y,t). Se tomará la pila como un sólido estático, por lo que el principal mecanismo de calor dentro de la pila será por conducción, en el cual habrá generación volumétrica debido a las reacciones exotérmicas de los microorganismos y la oxidación de la materia orgánica, las dos fuentes usan el oxígeno en sus reacciones.
 En la superficie superior habrá intercambio por convección, y se asumirá el suelo como una superficie adiabática que no influye en el balance.
@@ -43,7 +43,7 @@ $$
 \end{aligned}
 $$
 
-**Esquema gráfico**
+4. **Esquema gráfico**
 
 Sistema original, unidimensional, con difusión y conducción en sentidos opuestos y con base impermeable.
 
@@ -53,7 +53,25 @@ Representación de propuesta con sopladores y termostáto.
 
 <img width="937" height="501" alt="image" src="https://github.com/user-attachments/assets/55cb6ef9-e1f6-4a4e-abc8-59350349d7db" />
 
+5. Descripción del método númerico
 
+Se implementó un modelo transiente unidimensional, debido a la naturaleza de la fuente de calor volumétrica y consumo de $O_2$ estas están acopladas de forma no lineal. 
+En los pasos de discretización, primero se divide el dominio vertical de altura $H = 2{,}5\ \text{m}$ en $N = 101$ nodos iguales, mientras el tiempo avanza con paso uniforme $\Delta t$ hasta $t_{\text{max}}$. Luego, las derivadas temporales se aproximan con diferencias hacia adelante y las derivadas espaciales de segundo orden con diferencias centrales.
+
+Quedando como: 
+
+$$
+C_i^{(k+1)} = C_i^n + D_{ef} \Delta t \frac{C_{i-1}^{(k)} - 2C_i^{(k)} + C_{i+1}^{(k)}}{\epsilon \Delta y^2} - \frac{\Delta t}{\epsilon} r_{O_2}(T_i^{(k)}, C_i^{(k)})
+$$
+
+y
+
+$$
+T_i^{(k+1)} = T_i^n + k_{ef} \Delta t \frac{T_{i-1}^{(k)} - 2T_i^{(k)} + T_{i+1}^{(k)}}{\rho c_p \Delta y^2} + \frac{\Delta t q_{gen}}{\rho c_p}(T_i^{(k)}, C_i^{(k+1)})
+$$
+
+Para resolver este acoplamiento en el tiempo y en el espacio se emplea un esquema FTCS (Forward-Time Central-Space) en forma matricial con NumPy, combinado en cada paso temporal $\Delta t$ con una iteración de punto fijo (Picard) con índice $k$.
+En cada iteración $k$, primero se actualiza el perfil de concentración de oxígeno $C_i^{(k+1)}$ a partir del estado anterior y las estimaciones iteradas $(T_i^{(k)}, C_i^{(k)})$, y luego se actualiza la temperatura $T_i^{(k+1)}$ empleando la nueva concentración $C_i^{(k+1)}$ y la estimación térmica $T_i^{(k)}$, para seguir al siguiente paso.
 
 
 
