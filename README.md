@@ -6,7 +6,7 @@ Las pilas de compostaje son un método utilizado a escala semi-industrial para t
 
 2. **Declaración uso de IA:**
 
-Se hizo uso de Inteligencia artificial (Gemini, ChatGPT) para la investigación y busqueda de fuentes, para la revisión de código, para la redacción de ecuaciones en formato LaTeX, y para revisar el cumplimiento con la rúbrica. No se hizo uso de la IA para el código de manera generativa, sino que en la resolución de problemas técnicos, orientación para el procedimiento y debugging, según indica el reglamente del curso. Gran parte del código fue reutilizado desde el curso en Coursera "Transferencia de momentum, calor y masa computacional".
+Se hizo uso de Inteligencia artificial (Gemini, ChatGPT) para la investigación y busqueda de fuentes, para la revisión de código, para la redacción de ecuaciones en formato LaTeX, y para revisar el cumplimiento con la rúbrica. No se hizo uso de la IA para el código de manera generativa, sino que en la resolución de problemas técnicos, orientación para el procedimiento y debugging, según indica el reglamento del curso. Gran parte del código fue reutilizado desde el curso en Coursera "Transferencia de momentum, calor y masa computacional".
 
 3. **Descripción del problema y modelo:**
 
