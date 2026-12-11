@@ -73,7 +73,7 @@ $$
 Para resolver este acoplamiento en el tiempo y en el espacio se emplea un esquema FTCS (Forward-Time Central-Space) en forma matricial con NumPy, combinado en cada paso temporal $\Delta t$ con una iteración de punto fijo (Picard) con índice $k$.
 En cada iteración $k$, primero se actualiza el perfil de concentración de oxígeno $C_i^{(k+1)}$ a partir del estado anterior y las estimaciones iteradas $(T_i^{(k)}, C_i^{(k)})$, y luego se actualiza la temperatura $T_i^{(k+1)}$ empleando la nueva concentración $C_i^{(k+1)}$ y la estimación térmica $T_i^{(k)}$, para seguir al siguiente paso.
 
-
+Este método es adecuado para estudiar la pila de compostaje porque la cinética con inhibición térmica y el acoplamiento con el oxígeno son no lineales, y la iteración de punto fijo dentro de cada paso resuelve esa problemática sin necesidad de linealizaciones complejas ni sistemas implícitos acoplados de gran tamaño. Al mismo tiempo, frente a los gradientes térmicos y de oxígeno que se desarrollan e de baja conductividad efectiva a lo largo de 7 a 14 días, la forma explícita en el tiempo resulta fácil de implementar, y estable para $\Delta t$ suficientemente pequeños.
 
 
 
