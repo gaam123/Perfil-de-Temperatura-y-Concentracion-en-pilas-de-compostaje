@@ -96,6 +96,21 @@ Para utilizar el código descargue el documento "notebook_codigo_compostaje.ipyn
 
 10. **Gráficos generados**
 
+Se generan cuatro figuras principales en el Notebook que muestran la temperatura y concentración vs altura al final de cada día simulado en el caso original, y luego la temperatura y concentración vs tiempo con el modelo de aireación.
+Para descargar o ver las figuras con más detalles entrar a la carpeta "figuras" del repositorio. En esta estarán las imágenes en formato PNG denominadas "grafico_temperatura_original.PNG", "grafico_concentracion_original.PNG", "grafico_temperatura_aireacion.PNG" y "grafico_concentracion_aireacion.PNG".
+
+También las puede observar aquí en orden:
+
+<img width="690" height="375" alt="grafico_temperatura_original" src="https://github.com/user-attachments/assets/76cf1978-ad65-454e-ad4a-d154f461fa1f" />
+
+<img width="687" height="375" alt="grafico_concentracion_original" src="https://github.com/user-attachments/assets/11aff3f1-0e11-4869-be29-63894664e793" />
+
+<img width="690" height="375" alt="grafico_temperatura_aireacion" src="https://github.com/user-attachments/assets/f628153d-7094-46e5-aabc-716a57b16f9f" />
+
+<img width="687" height="375" alt="grafico_concentracion_aireacion" src="https://github.com/user-attachments/assets/8c6f7f4d-5bc8-40a9-9110-3fafb5c826fa" />
+
+
+
 
 
 
