@@ -90,7 +90,10 @@ Las variables que se seleccionaron para medir la independencia fueron: Temperatu
 Con esto se decidió elegir el sistema con 101 nodos ya que aumentarlo a 201 solo propone una diferencia 0.00192 % y 0.03203 % en temperatura y concentración respectivamente. Por lo que se elige el modelo intermedio entre trabajo computacional y simpleza.
 
 8. **Instrucciones para ejecutar el código**
-9. **Gráficos generados**
+
+El código se realizó en python 3.13.18 y se usaron las librerías "NumPy" versión 2.4.6 y "MatPlotLib" versión 3.10.0. Pero el mínimo para poder correr los códigos es Python 3.10+, NumPy 1.25+ y MatPlotLib 3.7+.
+Para utilizar el d
+10. **Gráficos generados**
 
 
 
